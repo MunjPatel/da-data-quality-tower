@@ -11,4 +11,7 @@ streamlit run app/dashboard.py
 pytest tests -q
 ```
 
+## Live demo
+
+[https://da-data-quality-tower.streamlit.app/](https://da-data-quality-tower.streamlit.app/)
 Committed artifacts under `outputs/` (when present) power the demo dashboard.
