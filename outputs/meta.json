@@ -1,0 +1,71 @@
+{
+  "rag_status": "RED",
+  "n_rows": 1236,
+  "n_base_rows": 1200,
+  "n_flagged_total": 203,
+  "flagged_rate_pct": 16.42,
+  "fault_injection": {
+    "fault_null_key": 60,
+    "fault_duplicate": 36,
+    "fault_late_load": 60,
+    "fault_unit_error": 48,
+    "fault_stale": 7
+  },
+  "detection": {
+    "NullKey": {
+      "fault_type": "null_key",
+      "precision": 0.968,
+      "recall": 1.0,
+      "f1": 0.984,
+      "TP": 60,
+      "FP": 2,
+      "FN": 0
+    },
+    "ReturnMagnitude": {
+      "fault_type": "unit_error",
+      "precision": 1.0,
+      "recall": 0.896,
+      "f1": 0.945,
+      "TP": 43,
+      "FP": 0,
+      "FN": 5
+    },
+    "DuplicateRow": {
+      "fault_type": "duplicate",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "TP": 36,
+      "FP": 0,
+      "FN": 0
+    },
+    "StaleRefresh": {
+      "fault_type": "stale",
+      "precision": 0.8,
+      "recall": 0.571,
+      "f1": 0.667,
+      "TP": 4,
+      "FP": 1,
+      "FN": 3
+    },
+    "LateLoad": {
+      "fault_type": "late_load",
+      "precision": 0.896,
+      "recall": 1.0,
+      "f1": 0.945,
+      "TP": 60,
+      "FP": 7,
+      "FN": 0
+    }
+  },
+  "macro_precision": 0.933,
+  "macro_recall": 0.893,
+  "macro_f1": 0.908,
+  "kpi_bias": {
+    "null_key_aum_bias_pct": -4.98,
+    "unit_error_return_pct_bias_pct": -4538.9,
+    "duplicate_flows_in_bias_pct": 2.98,
+    "stale_aum_bias_pct": 0.39
+  },
+  "n_incidents": 213
+}

@@ -1,0 +1,5 @@
+fault_type,kpi,metric,true_value,naive_value,bias_pct,description
+null_key,AUM,mean (fill-zero),3122.58,2967.07,-4.98,Mean AUM understated when null rows filled with 0
+unit_error,return_pct,mean,0.005685,-0.252345,-4538.9,Mean return inflated ~100× when bps rows not filtered
+duplicate,flows_in,sum,8992.17,9260.25,2.98,Total inflows overstated when duplicate rows not removed
+stale,AUM,sum (stale rows),18924.98,18999.39,0.39,AUM sum for stale rows: frozen value vs. true evolved AUM

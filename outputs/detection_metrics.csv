@@ -1,0 +1,6 @@
+rule,severity,fault_type,TP,FP,FN,TN,precision,recall,f1
+NullKey,CRITICAL,null_key,60,2,0,1174,0.968,1.0,0.984
+ReturnMagnitude,CRITICAL,unit_error,43,0,5,1188,1.0,0.896,0.945
+DuplicateRow,HIGH,duplicate,36,0,0,1200,1.0,1.0,1.0
+StaleRefresh,HIGH,stale,4,1,3,1228,0.8,0.571,0.667
+LateLoad,LOW,late_load,60,7,0,1169,0.896,1.0,0.945

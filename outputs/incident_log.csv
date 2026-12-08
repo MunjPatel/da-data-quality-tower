@@ -1,0 +1,214 @@
+date,fund_id,rule,severity,detail
+2026-01-02,FUND_001,StaleRefresh,HIGH,AUM=3976.11 frozen ≥3 consecutive business days
+2026-01-02,FUND_013,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-01-02,FUND_014,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-01-02,FUND_016,ReturnMagnitude,CRITICAL,"return_pct=163.77% — outside [-20%, +20%] plausible range"
+2026-01-05,FUND_001,StaleRefresh,HIGH,AUM=3976.11 frozen ≥3 consecutive business days
+2026-01-05,FUND_019,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-01-06,FUND_001,StaleRefresh,HIGH,AUM=3976.11 frozen ≥3 consecutive business days
+2026-01-06,FUND_011,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-01-06,FUND_012,ReturnMagnitude,CRITICAL,"return_pct=-17.17% — outside [-20%, +20%] plausible range"
+2026-01-06,FUND_018,DuplicateRow,HIGH,Duplicate row for fund_id=FUND_018 on 2026-01-06
+2026-01-07,FUND_001,DuplicateRow,HIGH,Duplicate row for fund_id=FUND_001 on 2026-01-07
+2026-01-07,FUND_001,StaleRefresh,HIGH,AUM=3976.11 frozen ≥3 consecutive business days
+2026-01-07,FUND_002,DuplicateRow,HIGH,Duplicate row for fund_id=FUND_002 on 2026-01-07
+2026-01-07,FUND_012,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-01-08,FUND_001,StaleRefresh,HIGH,AUM=3976.11 frozen ≥3 consecutive business days
+2026-01-08,FUND_002,ReturnMagnitude,CRITICAL,"return_pct=127.87% — outside [-20%, +20%] plausible range"
+2026-01-08,FUND_004,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-01-08,FUND_012,ReturnMagnitude,CRITICAL,"return_pct=81.65% — outside [-20%, +20%] plausible range"
+2026-01-08,FUND_013,DuplicateRow,HIGH,Duplicate row for fund_id=FUND_013 on 2026-01-08
+2026-01-09,FUND_004,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-01-12,FUND_006,ReturnMagnitude,CRITICAL,"return_pct=-78.1% — outside [-20%, +20%] plausible range"
+2026-01-13,FUND_005,DuplicateRow,HIGH,Duplicate row for fund_id=FUND_005 on 2026-01-13
+2026-01-13,FUND_005,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-01-13,FUND_005,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-01-13,FUND_010,LateLoad,LOW,load_time=1796s > SLA 300s
+2026-01-13,FUND_012,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-01-13,FUND_018,LateLoad,LOW,load_time=454s > SLA 300s
+2026-01-14,FUND_001,LateLoad,LOW,load_time=433s > SLA 300s
+2026-01-14,FUND_007,LateLoad,LOW,load_time=1340s > SLA 300s
+2026-01-14,FUND_014,ReturnMagnitude,CRITICAL,"return_pct=16.17% — outside [-20%, +20%] plausible range"
+2026-01-14,FUND_016,LateLoad,LOW,load_time=1860s > SLA 300s
+2026-01-15,FUND_005,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-01-15,FUND_009,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-01-15,FUND_011,LateLoad,LOW,load_time=861s > SLA 300s
+2026-01-15,FUND_013,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-01-15,FUND_014,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-01-16,FUND_001,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-01-16,FUND_003,LateLoad,LOW,load_time=1085s > SLA 300s
+2026-01-16,FUND_011,LateLoad,LOW,load_time=872s > SLA 300s
+2026-01-16,FUND_015,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-01-19,FUND_002,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-01-19,FUND_003,DuplicateRow,HIGH,Duplicate row for fund_id=FUND_003 on 2026-01-19
+2026-01-19,FUND_009,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-01-20,FUND_007,DuplicateRow,HIGH,Duplicate row for fund_id=FUND_007 on 2026-01-20
+2026-01-20,FUND_013,ReturnMagnitude,CRITICAL,"return_pct=44.5% — outside [-20%, +20%] plausible range"
+2026-01-20,FUND_014,DuplicateRow,HIGH,Duplicate row for fund_id=FUND_014 on 2026-01-20
+2026-01-21,FUND_001,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-01-21,FUND_011,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-01-21,FUND_013,LateLoad,LOW,load_time=1724s > SLA 300s
+2026-01-21,FUND_020,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-01-22,FUND_002,LateLoad,LOW,load_time=1324s > SLA 300s
+2026-01-22,FUND_002,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-01-22,FUND_007,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-01-22,FUND_008,LateLoad,LOW,load_time=749s > SLA 300s
+2026-01-22,FUND_012,LateLoad,LOW,load_time=1429s > SLA 300s
+2026-01-22,FUND_013,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-01-22,FUND_017,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-01-22,FUND_019,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-01-23,FUND_008,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-01-26,FUND_007,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-01-26,FUND_010,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-01-26,FUND_010,ReturnMagnitude,CRITICAL,"return_pct=-57.57% — outside [-20%, +20%] plausible range"
+2026-01-27,FUND_004,DuplicateRow,HIGH,Duplicate row for fund_id=FUND_004 on 2026-01-27
+2026-01-27,FUND_007,ReturnMagnitude,CRITICAL,"return_pct=-11.63% — outside [-20%, +20%] plausible range"
+2026-01-27,FUND_011,DuplicateRow,HIGH,Duplicate row for fund_id=FUND_011 on 2026-01-27
+2026-01-27,FUND_013,LateLoad,LOW,load_time=958s > SLA 300s
+2026-01-28,FUND_007,LateLoad,LOW,load_time=400s > SLA 300s
+2026-01-28,FUND_012,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-01-28,FUND_018,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-01-29,FUND_001,DuplicateRow,HIGH,Duplicate row for fund_id=FUND_001 on 2026-01-29
+2026-01-29,FUND_005,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-01-29,FUND_006,LateLoad,LOW,load_time=328s > SLA 300s
+2026-01-29,FUND_007,LateLoad,LOW,load_time=620s > SLA 300s
+2026-01-29,FUND_008,LateLoad,LOW,load_time=1680s > SLA 300s
+2026-01-29,FUND_009,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-01-29,FUND_016,LateLoad,LOW,load_time=1148s > SLA 300s
+2026-01-29,FUND_016,ReturnMagnitude,CRITICAL,"return_pct=-69.32% — outside [-20%, +20%] plausible range"
+2026-01-30,FUND_002,LateLoad,LOW,load_time=664s > SLA 300s
+2026-01-30,FUND_004,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-01-30,FUND_005,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-01-30,FUND_012,DuplicateRow,HIGH,Duplicate row for fund_id=FUND_012 on 2026-01-30
+2026-01-30,FUND_014,LateLoad,LOW,load_time=1080s > SLA 300s
+2026-01-30,FUND_016,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-01-30,FUND_017,LateLoad,LOW,load_time=1671s > SLA 300s
+2026-01-30,FUND_019,ReturnMagnitude,CRITICAL,"return_pct=-111.74% — outside [-20%, +20%] plausible range"
+2026-02-02,FUND_013,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-02-02,FUND_015,LateLoad,LOW,load_time=1247s > SLA 300s
+2026-02-03,FUND_003,DuplicateRow,HIGH,Duplicate row for fund_id=FUND_003 on 2026-02-03
+2026-02-03,FUND_005,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-02-03,FUND_007,ReturnMagnitude,CRITICAL,"return_pct=33.64% — outside [-20%, +20%] plausible range"
+2026-02-03,FUND_015,DuplicateRow,HIGH,Duplicate row for fund_id=FUND_015 on 2026-02-03
+2026-02-04,FUND_001,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-02-04,FUND_002,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-02-04,FUND_004,ReturnMagnitude,CRITICAL,"return_pct=-146.95% — outside [-20%, +20%] plausible range"
+2026-02-04,FUND_007,LateLoad,LOW,load_time=2091s > SLA 300s
+2026-02-04,FUND_016,ReturnMagnitude,CRITICAL,"return_pct=37.6% — outside [-20%, +20%] plausible range"
+2026-02-05,FUND_010,LateLoad,LOW,load_time=1984s > SLA 300s
+2026-02-05,FUND_011,LateLoad,LOW,load_time=1209s > SLA 300s
+2026-02-05,FUND_012,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-02-05,FUND_013,LateLoad,LOW,load_time=1077s > SLA 300s
+2026-02-06,FUND_006,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-02-06,FUND_007,ReturnMagnitude,CRITICAL,"return_pct=13.19% — outside [-20%, +20%] plausible range"
+2026-02-06,FUND_009,LateLoad,LOW,load_time=1144s > SLA 300s
+2026-02-06,FUND_011,LateLoad,LOW,load_time=1372s > SLA 300s
+2026-02-09,FUND_001,DuplicateRow,HIGH,Duplicate row for fund_id=FUND_001 on 2026-02-09
+2026-02-09,FUND_003,DuplicateRow,HIGH,Duplicate row for fund_id=FUND_003 on 2026-02-09
+2026-02-09,FUND_005,ReturnMagnitude,CRITICAL,"return_pct=116.82% — outside [-20%, +20%] plausible range"
+2026-02-09,FUND_016,LateLoad,LOW,load_time=439s > SLA 300s
+2026-02-09,FUND_020,LateLoad,LOW,load_time=302s > SLA 300s
+2026-02-10,FUND_014,DuplicateRow,HIGH,Duplicate row for fund_id=FUND_014 on 2026-02-10
+2026-02-10,FUND_016,LateLoad,LOW,load_time=2073s > SLA 300s
+2026-02-11,FUND_002,LateLoad,LOW,load_time=1321s > SLA 300s
+2026-02-11,FUND_004,ReturnMagnitude,CRITICAL,"return_pct=12.48% — outside [-20%, +20%] plausible range"
+2026-02-11,FUND_009,LateLoad,LOW,load_time=1327s > SLA 300s
+2026-02-11,FUND_010,LateLoad,LOW,load_time=1694s > SLA 300s
+2026-02-11,FUND_010,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-02-11,FUND_011,DuplicateRow,HIGH,Duplicate row for fund_id=FUND_011 on 2026-02-11
+2026-02-12,FUND_005,LateLoad,LOW,load_time=969s > SLA 300s
+2026-02-12,FUND_007,DuplicateRow,HIGH,Duplicate row for fund_id=FUND_007 on 2026-02-12
+2026-02-12,FUND_013,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-02-12,FUND_015,LateLoad,LOW,load_time=1972s > SLA 300s
+2026-02-12,FUND_016,LateLoad,LOW,load_time=958s > SLA 300s
+2026-02-12,FUND_020,DuplicateRow,HIGH,Duplicate row for fund_id=FUND_020 on 2026-02-12
+2026-02-13,FUND_001,LateLoad,LOW,load_time=1816s > SLA 300s
+2026-02-13,FUND_012,DuplicateRow,HIGH,Duplicate row for fund_id=FUND_012 on 2026-02-13
+2026-02-13,FUND_017,LateLoad,LOW,load_time=1560s > SLA 300s
+2026-02-16,FUND_006,ReturnMagnitude,CRITICAL,"return_pct=36.22% — outside [-20%, +20%] plausible range"
+2026-02-16,FUND_008,DuplicateRow,HIGH,Duplicate row for fund_id=FUND_008 on 2026-02-16
+2026-02-16,FUND_009,LateLoad,LOW,load_time=1608s > SLA 300s
+2026-02-16,FUND_017,ReturnMagnitude,CRITICAL,"return_pct=-70.64% — outside [-20%, +20%] plausible range"
+2026-02-17,FUND_002,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-02-17,FUND_002,ReturnMagnitude,CRITICAL,"return_pct=-126.1% — outside [-20%, +20%] plausible range"
+2026-02-17,FUND_007,ReturnMagnitude,CRITICAL,"return_pct=-34.44% — outside [-20%, +20%] plausible range"
+2026-02-17,FUND_014,DuplicateRow,HIGH,Duplicate row for fund_id=FUND_014 on 2026-02-17
+2026-02-17,FUND_017,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-02-17,FUND_019,LateLoad,LOW,load_time=1443s > SLA 300s
+2026-02-18,FUND_005,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-02-18,FUND_012,LateLoad,LOW,load_time=1801s > SLA 300s
+2026-02-18,FUND_012,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-02-19,FUND_005,ReturnMagnitude,CRITICAL,"return_pct=-90.18% — outside [-20%, +20%] plausible range"
+2026-02-19,FUND_018,DuplicateRow,HIGH,Duplicate row for fund_id=FUND_018 on 2026-02-19
+2026-02-19,FUND_019,LateLoad,LOW,load_time=1084s > SLA 300s
+2026-02-20,FUND_008,LateLoad,LOW,load_time=396s > SLA 300s
+2026-02-23,FUND_001,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-02-23,FUND_005,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-02-23,FUND_006,LateLoad,LOW,load_time=873s > SLA 300s
+2026-02-23,FUND_010,ReturnMagnitude,CRITICAL,"return_pct=119.6% — outside [-20%, +20%] plausible range"
+2026-02-23,FUND_012,ReturnMagnitude,CRITICAL,"return_pct=-27.15% — outside [-20%, +20%] plausible range"
+2026-02-23,FUND_014,LateLoad,LOW,load_time=464s > SLA 300s
+2026-02-24,FUND_012,LateLoad,LOW,load_time=1407s > SLA 300s
+2026-02-24,FUND_014,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-02-24,FUND_018,ReturnMagnitude,CRITICAL,"return_pct=-48.19% — outside [-20%, +20%] plausible range"
+2026-02-25,FUND_014,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-02-26,FUND_012,LateLoad,LOW,load_time=841s > SLA 300s
+2026-02-27,FUND_008,LateLoad,LOW,load_time=450s > SLA 300s
+2026-03-02,FUND_005,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-03-02,FUND_009,DuplicateRow,HIGH,Duplicate row for fund_id=FUND_009 on 2026-03-02
+2026-03-02,FUND_012,LateLoad,LOW,load_time=1236s > SLA 300s
+2026-03-02,FUND_015,ReturnMagnitude,CRITICAL,"return_pct=47.48% — outside [-20%, +20%] plausible range"
+2026-03-02,FUND_018,DuplicateRow,HIGH,Duplicate row for fund_id=FUND_018 on 2026-03-02
+2026-03-03,FUND_005,LateLoad,LOW,load_time=732s > SLA 300s
+2026-03-03,FUND_007,DuplicateRow,HIGH,Duplicate row for fund_id=FUND_007 on 2026-03-03
+2026-03-03,FUND_007,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-03-03,FUND_007,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-03-05,FUND_010,ReturnMagnitude,CRITICAL,"return_pct=127.71% — outside [-20%, +20%] plausible range"
+2026-03-05,FUND_017,ReturnMagnitude,CRITICAL,"return_pct=-10.09% — outside [-20%, +20%] plausible range"
+2026-03-06,FUND_001,ReturnMagnitude,CRITICAL,"return_pct=29.01% — outside [-20%, +20%] plausible range"
+2026-03-06,FUND_002,ReturnMagnitude,CRITICAL,"return_pct=76.26% — outside [-20%, +20%] plausible range"
+2026-03-06,FUND_005,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-03-06,FUND_013,ReturnMagnitude,CRITICAL,"return_pct=-90.94% — outside [-20%, +20%] plausible range"
+2026-03-06,FUND_015,DuplicateRow,HIGH,Duplicate row for fund_id=FUND_015 on 2026-03-06
+2026-03-09,FUND_001,ReturnMagnitude,CRITICAL,"return_pct=-162.01% — outside [-20%, +20%] plausible range"
+2026-03-09,FUND_006,ReturnMagnitude,CRITICAL,"return_pct=-37.33% — outside [-20%, +20%] plausible range"
+2026-03-09,FUND_010,LateLoad,LOW,load_time=1241s > SLA 300s
+2026-03-09,FUND_010,ReturnMagnitude,CRITICAL,"return_pct=-29.02% — outside [-20%, +20%] plausible range"
+2026-03-09,FUND_011,DuplicateRow,HIGH,Duplicate row for fund_id=FUND_011 on 2026-03-09
+2026-03-09,FUND_015,DuplicateRow,HIGH,Duplicate row for fund_id=FUND_015 on 2026-03-09
+2026-03-09,FUND_018,ReturnMagnitude,CRITICAL,"return_pct=-30.83% — outside [-20%, +20%] plausible range"
+2026-03-10,FUND_004,LateLoad,LOW,load_time=1111s > SLA 300s
+2026-03-10,FUND_005,DuplicateRow,HIGH,Duplicate row for fund_id=FUND_005 on 2026-03-10
+2026-03-10,FUND_009,LateLoad,LOW,load_time=571s > SLA 300s
+2026-03-10,FUND_010,DuplicateRow,HIGH,Duplicate row for fund_id=FUND_010 on 2026-03-10
+2026-03-10,FUND_019,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-03-10,FUND_020,ReturnMagnitude,CRITICAL,"return_pct=-102.48% — outside [-20%, +20%] plausible range"
+2026-03-11,FUND_007,LateLoad,LOW,load_time=373s > SLA 300s
+2026-03-11,FUND_017,LateLoad,LOW,load_time=1989s > SLA 300s
+2026-03-11,FUND_017,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-03-11,FUND_019,ReturnMagnitude,CRITICAL,"return_pct=-71.16% — outside [-20%, +20%] plausible range"
+2026-03-12,FUND_012,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-03-12,FUND_013,DuplicateRow,HIGH,Duplicate row for fund_id=FUND_013 on 2026-03-12
+2026-03-12,FUND_020,LateLoad,LOW,load_time=1240s > SLA 300s
+2026-03-13,FUND_014,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-03-13,FUND_017,LateLoad,LOW,load_time=994s > SLA 300s
+2026-03-16,FUND_018,LateLoad,LOW,load_time=647s > SLA 300s
+2026-03-17,FUND_004,LateLoad,LOW,load_time=1480s > SLA 300s
+2026-03-17,FUND_018,LateLoad,LOW,load_time=1125s > SLA 300s
+2026-03-18,FUND_019,DuplicateRow,HIGH,Duplicate row for fund_id=FUND_019 on 2026-03-18
+2026-03-18,FUND_020,DuplicateRow,HIGH,Duplicate row for fund_id=FUND_020 on 2026-03-18
+2026-03-19,FUND_003,ReturnMagnitude,CRITICAL,"return_pct=-15.72% — outside [-20%, +20%] plausible range"
+2026-03-19,FUND_004,LateLoad,LOW,load_time=894s > SLA 300s
+2026-03-19,FUND_009,DuplicateRow,HIGH,Duplicate row for fund_id=FUND_009 on 2026-03-19
+2026-03-20,FUND_001,LateLoad,LOW,load_time=1991s > SLA 300s
+2026-03-20,FUND_012,LateLoad,LOW,load_time=659s > SLA 300s
+2026-03-20,FUND_014,LateLoad,LOW,load_time=1425s > SLA 300s
+2026-03-20,FUND_019,ReturnMagnitude,CRITICAL,"return_pct=42.1% — outside [-20%, +20%] plausible range"
+2026-03-23,FUND_004,LateLoad,LOW,load_time=865s > SLA 300s
+2026-03-24,FUND_018,ReturnMagnitude,CRITICAL,"return_pct=47.47% — outside [-20%, +20%] plausible range"
+2026-03-25,FUND_007,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-03-25,FUND_016,NullKey,CRITICAL,AUM is null — row excluded from reporting
+2026-03-25,FUND_020,LateLoad,LOW,load_time=563s > SLA 300s
+2026-03-26,FUND_007,ReturnMagnitude,CRITICAL,"return_pct=18.29% — outside [-20%, +20%] plausible range"
+2026-03-26,FUND_014,ReturnMagnitude,CRITICAL,"return_pct=-51.51% — outside [-20%, +20%] plausible range"
+2026-03-26,FUND_017,ReturnMagnitude,CRITICAL,"return_pct=-15.57% — outside [-20%, +20%] plausible range"

@@ -1,0 +1,6 @@
+rule,severity,n_flagged,flag_rate_pct,status
+NullKey,CRITICAL,62,5.02,FAIL
+ReturnMagnitude,CRITICAL,43,3.48,FAIL
+DuplicateRow,HIGH,36,2.91,FAIL
+StaleRefresh,HIGH,5,0.4,FAIL
+LateLoad,LOW,67,5.42,FAIL
